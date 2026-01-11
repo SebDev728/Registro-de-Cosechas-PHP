@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="44" viewBox="0 0 160 44" fill="none">
+  <rect rx="8" width="160" height="44" fill="#06b6d4" />
+  <g transform="translate(10,6)">
+    <circle cx="16" cy="12" r="10" fill="#fff" />
+    <path d="M8 12c2-6 12-6 14 0" stroke="#06b6d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="40" y="18" font-family="Poppins,Arial" font-weight="700" font-size="14" fill="#fff">Rudier</text>
+  </g>
+</svg>

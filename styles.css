@@ -1,0 +1,88 @@
+/* styles.css - refreshed beautiful theme for Rudier */
+:root{
+  --bg:#e6f9f8;
+  --card:#ffffff;
+  --accent:#06b6d4;
+  --accent-2:#0ea5a0;
+  --accent-3:#0f766e;
+  --muted:#64748b;
+  --shadow: 0 12px 30px rgba(3,15,20,0.06);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:linear-gradient(180deg,var(--bg),#ffffff);font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Arial;color:#042b2b}
+.wrap{max-width:1100px;margin:28px auto;padding:26px}
+
+/* App bar */
+header.appbar{display:flex;align-items:center;justify-content:space-between;padding:18px;border-radius:14px;background:linear-gradient(90deg,var(--accent-3),var(--accent));color:#fff;box-shadow:var(--shadow);margin-bottom:18px}
+header.appbar h1{font-family:'Baloo 2',cursive;margin:0;font-size:20px}
+.lead{color:rgba(255,255,255,0.92);font-weight:600}
+
+/* Grid and cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.card{background:var(--card);padding:18px;border-radius:16px;box-shadow:var(--shadow);border:1px solid rgba(8,30,30,0.03)}
+.card h3{margin:0 0 10px;font-size:18px}
+.muted{color:var(--muted)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;padding:10px 14px;border-radius:12px;text-decoration:none;border:none;font-weight:700}
+.btn.alt{background:linear-gradient(90deg,var(--accent-2),var(--accent-3));box-shadow:0 6px 18px rgba(6,22,28,0.06)}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(6,182,212,0.12)}
+
+.small{font-size:13px;color:var(--muted)}
+.row{display:flex;gap:12px;align-items:center}
+
+/* Inputs */
+/* Text fields: clearer visible border and subtle background */
+input[type=text],input[type=number],select,textarea{
+  padding:12px;border-radius:12px;border:1px solid rgba(0,0,0,0.12);outline:none;font-size:15px;background:#ffffff;transition:box-shadow .18s ease, border-color .12s ease
+}
+input[type=text]:focus,select:focus,textarea:focus{
+  box-shadow:0 10px 30px rgba(6,22,28,0.08);border-color:rgba(0,0,0,0.24)
+}
+
+/* Slight inner contrast so inputs read on the page */
+input[type=text],input[type=number],textarea{background:linear-gradient(180deg,#ffffff,#fbffff)}
+
+.cols{display:flex;gap:18px;flex-wrap:wrap}
+.col{flex:1;min-width:300px}
+
+.list-row{display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:12px;background:linear-gradient(180deg,#ffffff,#fbffff);margin-bottom:10px}
+.meta{color:var(--muted);font-size:13px}
+.errors{margin:10px 0}
+.err{background:#fff6f6;color:#9b1b1b;padding:8px;border-radius:8px}
+@media(max-width:720px){.cols{flex-direction:column}}
+
+/* tables */
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:10px;border-bottom:1px solid #f5fbfb;text-align:left}
+.table th{background:transparent;color:var(--muted);font-weight:600}
+
+.footnote{font-size:13px;color:var(--muted);margin-top:12px}
+
+.actions{display:flex;gap:8px}
+
+/* Decorative */
+.hero{display:flex;align-items:center;gap:18px;padding:18px;border-radius:12px;background:linear-gradient(180deg,rgba(6,182,212,0.06),rgba(14,165,160,0.03));margin-bottom:18px}
+.hero h2{margin:0}
+
+/* forms alignment */
+.form-row{display:flex;gap:12px;align-items:center}
+
+/* Product cards coloring and product-link as large button */
+.products-grid .card{color:#fff;border:none;box-shadow:0 18px 40px rgba(6,30,30,0.08);background:linear-gradient(180deg,#0ea5a0,#06b6d4)}
+.products-grid .card .small{color:rgba(255,255,255,0.85)}
+.products-grid .card h3{margin:0 0 12px;font-size:20px}
+.products-grid .card a.product-link{display:inline-block;padding:10px 14px;border-radius:10px;background:rgba(255,255,255,0.12);color:#fff;text-decoration:none;font-weight:800}
+.products-grid .card a.product-link:focus,.products-grid .card a.product-link:hover{background:rgba(255,255,255,0.18);transform:translateY(-2px)}
+
+/* color palette variants */
+.products-grid .card:nth-child(6n+1){background:linear-gradient(135deg,#06b6d4,#0ea5a0)}
+.products-grid .card:nth-child(6n+2){background:linear-gradient(135deg,#f97316,#fb923c)}
+.products-grid .card:nth-child(6n+3){background:linear-gradient(135deg,#8b5cf6,#7c3aed)}
+.products-grid .card:nth-child(6n+4){background:linear-gradient(135deg,#06b6d4,#06a6d4)}
+.products-grid .card:nth-child(6n+5){background:linear-gradient(135deg,#ef4444,#fb7185)}
+.products-grid .card:nth-child(6n+6){background:linear-gradient(135deg,#10b981,#34d399)}
+
+/* Ensure product small text readable */
+.products-grid .card .small{opacity:0.95}
+
